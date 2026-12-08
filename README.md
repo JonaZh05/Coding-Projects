@@ -3,11 +3,12 @@ Welcome to my collection of Python and data analysis projects. This repository s
 
 ---
 ##  Survey of Professional Forecasters – Final Project 
-**Notebook:** [`Survey of Professional Forecasters Project.ipynb`](https://github.com/JonaZh05/Coding-Projects/blob/2a583b7c55e882e1785468cbb17629ab56bce880/Zheng_Jonathan%20(2).ipynb)  
+**Part 1:** [`SPF Part 1 - Simulation.ipynb`](SPF%20Part%201%20-%20Simulation.ipynb): tests forecast calibration on simulated forecasters  
+**Part 2:** [`SPF Part 2 - Forecast Calibration.ipynb`](SPF%20Part%202%20-%20Forecast%20Calibration.ipynb): applies the test to Survey of Professional Forecasters unemployment data and actual unemployment rates  
 
 A structured analysis exploring forecast distributions, probability modeling, and economic expectations. 
 
-**Tools:** Python, Pandas, NumPy, Matplotlib
+**Tools:** Python, Pandas, NumPy, SciPy, Matplotlib
 
 ---
 
